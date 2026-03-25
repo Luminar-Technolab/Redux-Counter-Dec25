@@ -693,8 +693,13 @@
         - Packages installed to use Redux in React App
             - React-Redux : Official React bindings for Redux - npm install react-redux
                 - Provider : makes the Redux store available to all components in your app.
+                - useSelector Hook : used to select reducer from store to Compoenent
+                - useDispatch Hook : used to Dispatch action from component, it returns a function, it can be used to dispatch action
             - Redux-Toolkit : Toolset for efficient Redux development - npm install @reduxjs/toolkit
                 - configureStore() : used to create store 
+                - createReducer() : used to create reducer, updatee state will be stored in reducer
+                - createAction() : used to generate action, logic to update state value
+                - createSlice() : used to combine action and its reducer together
         - To Implement Redux logic in an existing react app
             1. Install npm install @reduxjs/toolkit react-redux
             2. Create a redux folder in src 
